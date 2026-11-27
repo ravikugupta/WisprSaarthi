@@ -1,0 +1,6 @@
+{
+  "name": "WisprSaarthi",
+  "description": "Voice-first AI companion for elderly Indians living alone, monitoring daily wellbeing, preserving life stories, and keeping families informed.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
